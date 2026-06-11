@@ -1,0 +1,6 @@
+Final Inspection Report,,,,,,,,,,,,,,,,,,,
+Max.Shift/GHz,Min.Shift/GHz,Max.IL/dB,Min.IL/dB,PDL/dB,Ripple(dB),Adjecent channel isolation@GHz_8,Adjecent channel isolation@GHz_10,Adjecent channel isolation@GHz_12.5,GDR(PS)_8,GDR(PS)_10,GDR(PS)_12.5,GDS_12.5,CD(ps/nm)_10,CD(ps/nm)_12.5,Pass BW Min (GHz) @ dB_3,Pass BW Min (GHz) @ dB_0.5,Stopband,PMD_10,Uniforminty /dB
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+,,,,,,,,,,,,,,,,,,,
+CCF,ITU Shift,Max.IL,Min.IL,PDL,Ripple,Adjecent channel isolation@GHz,,,GDR(PS),GDR(PS),GDR(PS),GDS,CD(ps/nm),CD(ps/nm),Pass BW Min (GHz) @ dB,,Stopband,PMD,
+(GHz),(GHz),(dB),(dB),(dB),(dB),8,10,12.5,8,10,12.5,12.5,10,12.5,0.5,3,(GHz),10,

@@ -1,0 +1,194 @@
+<AMTS>
+	<SN DESCRIPTION="Serial Number">CFOIC00013159</SN>
+	<PN DESCRIPTION="PN">77601053G</PN>
+	<SPEC DESCRIPTION="SPEC">Z4620</SPEC>
+	<SPECNO DESCRIPTION="SPECNO">Z4620-05</SPECNO>
+	<SO DESCRIPTION="SO">551018592-4.1C</SO>
+	<PD_PIN_COUNT DESCRIPTION="PD_PIN_COUNT"/>
+	<PROCESS_TYPE DESCRIPTION="Process Type"/>
+	<PROCESS_TYPE_UP DESCRIPTION="Process Type Up">CFOI_CORE_SPECPF</PROCESS_TYPE_UP>
+	<DEMUX_SN DESCRIPTION="DEMUX_SN"/>
+	<MUX_SN DESCRIPTION="MUX_SN"/>
+	<TT DESCRIPTION="Test Type 1.Normal 2.Retest 3.Final">1</TT>
+	<SOFTWARE DESCRIPTION="Software GFQC 1830 OSA EVOA DC EXFO DEVICE"/>
+	<USER DESCRIPTION="Operator"/>
+	<START DESCRIPTION="Start Time"/>
+	<DATE DESCRIPTION="Finish Time"/>
+	<COMPUTER DESCRIPTION="Computer Name"/>
+	<FreeCheckType DESCRIPTION="Reduce Testing Module">-1</FreeCheckType>
+	<Error DESCRIPTION="Error Message"/>
+	<GS_Status DESCRIPTION="Golden Sample Status -1.Ready 0.Pending 1.Error 2.OK">2</GS_Status>
+	<GS_Date DESCRIPTION="Golden Sample Lastest Modify Date">2017-12-29 10:35:02</GS_Date>
+	<LastestDate DESCRIPTION="Lastest Testing Date">2017-12-26 01:27:07</LastestDate>
+	<ABNORMALTYPE DESCRIPTION="Failure Codes"/>
+	<TEMP VALUE="0" CAPTION="23">
+		<PORT VALUE="Com-To-Even-ITU" PORT_VALUE="1-&gt;1">
+			<SC/>
+			<SC_RELATIVE/>
+			<EXFO/>
+			<EXFO_RELATIVE/>
+			<MEMSVOA/>
+			<MEMSVOA_RELATIVE/>
+			<EX>
+				<KEY NAME="MaxIL(148a5e6d)" MAX="1.200000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="0.723000"/>
+				<KEY NAME="MinIL(e654f393)" MAX="1.200000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="0.593000"/>
+				<KEY NAME="Ripple(1ef41ccb)" MAX="0.300000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="0.089000"/>
+				<KEY NAME="PDL(a63b3936)" MAX="0.150000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="0.082000"/>
+				<KEY NAME="Shift(b0e8af65)" MAX="3.000000" MIN="-3.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="-0.434000"/>
+				<KEY NAME="Uniformity(48ac5def)" MAX="0.300000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="0.042000"/>
+				<KEY NAME="Adj_Iso(81617029)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="29.603000"/>
+				<KEY NAME="Adj_Iso(d5d927fb)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="29.412000"/>
+				<KEY NAME="Adj_Iso(ae1afc6e)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="29.412000"/>
+				<KEY NAME="Adj_Iso(2f165776)" MAX="40.000000" MIN="24.500000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="28.691000"/>
+				<KEY NAME="Adj_Iso(3a825d06)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="24.336000"/>
+				<KEY NAME="Adj_Iso(418f9e5a)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="14.110000"/>
+				<KEY NAME="Crosstalk(615e2ee2)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="20.140000"/>
+				<KEY NAME="Crosstalk(f7569a92)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="21.661000"/>
+				<KEY NAME="Crosstalk(cf09025d)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="24.723000"/>
+				<KEY NAME="Crosstalk(3503cc34)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="30.727000"/>
+				<KEY NAME="Crosstalk(b0716925)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="34.528000"/>
+				<KEY NAME="Crosstalk(6028c187)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="35.715000"/>
+				<KEY NAME="Crosstalk(15bd2a74)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="37.923000"/>
+				<KEY NAME="Passband(a5550731)" MAX="150.000000" MIN="30.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="41.017000"/>
+				<KEY NAME="Passband(4f6dce5f)" MAX="150.000000" MIN="30.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="44.109000"/>
+				<KEY NAME="Passband(e05c53a5)" MAX="150.000000" MIN="40.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="50.273000"/>
+				<KEY NAME="Passband(7841525a)" MAX="150.000000" MIN="40.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="60.671000"/>
+				<KEY NAME="Passband(a1c6cd2b)" MAX="150.000000" MIN="40.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="68.124000"/>
+				<KEY NAME="Passband(4c7851d8)" MAX="150.000000" MIN="40.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="70.243000"/>
+				<KEY NAME="Passband(96e2b3fb)" MAX="150.000000" MIN="40.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="74.014000"/>
+			</EX>
+		</PORT>
+		<PORT VALUE="Com-To-Odd-ITU" PORT_VALUE="1-&gt;2">
+			<SC/>
+			<SC_RELATIVE/>
+			<EXFO/>
+			<EXFO_RELATIVE/>
+			<MEMSVOA/>
+			<MEMSVOA_RELATIVE/>
+			<EX>
+				<KEY NAME="MaxIL(148a5e6d)" MAX="1.200000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="0.608000"/>
+				<KEY NAME="MinIL(e654f393)" MAX="1.200000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="0.426000"/>
+				<KEY NAME="Ripple(1ef41ccb)" MAX="0.300000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="0.130000"/>
+				<KEY NAME="PDL(a63b3936)" MAX="0.150000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="0.125000"/>
+				<KEY NAME="Shift(b0e8af65)" MAX="3.000000" MIN="-3.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="-0.482000"/>
+				<KEY NAME="Uniformity(48ac5def)" MAX="0.300000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="0.071000"/>
+				<KEY NAME="Adj_Iso(81617029)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="28.509000"/>
+				<KEY NAME="Adj_Iso(d5d927fb)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="28.334000"/>
+				<KEY NAME="Adj_Iso(ae1afc6e)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="28.334000"/>
+				<KEY NAME="Adj_Iso(2f165776)" MAX="40.000000" MIN="24.500000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="28.192000"/>
+				<KEY NAME="Adj_Iso(3a825d06)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="24.273000"/>
+				<KEY NAME="Adj_Iso(418f9e5a)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="14.262000"/>
+				<KEY NAME="Crosstalk(615e2ee2)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="19.229000"/>
+				<KEY NAME="Crosstalk(f7569a92)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="20.997000"/>
+				<KEY NAME="Crosstalk(cf09025d)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="24.335000"/>
+				<KEY NAME="Crosstalk(3503cc34)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="30.510000"/>
+				<KEY NAME="Crosstalk(b0716925)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="34.526000"/>
+				<KEY NAME="Crosstalk(6028c187)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="35.735000"/>
+				<KEY NAME="Crosstalk(15bd2a74)" MAX="150.000000" MIN="0.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="38.024000"/>
+				<KEY NAME="Passband(a5550731)" MAX="150.000000" MIN="30.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="39.495000"/>
+				<KEY NAME="Passband(4f6dce5f)" MAX="150.000000" MIN="30.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="43.021000"/>
+				<KEY NAME="Passband(e05c53a5)" MAX="150.000000" MIN="40.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="49.625000"/>
+				<KEY NAME="Passband(7841525a)" MAX="150.000000" MIN="40.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="60.336000"/>
+				<KEY NAME="Passband(a1c6cd2b)" MAX="150.000000" MIN="40.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="67.795000"/>
+				<KEY NAME="Passband(4c7851d8)" MAX="150.000000" MIN="40.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="69.900000"/>
+				<KEY NAME="Passband(96e2b3fb)" MAX="150.000000" MIN="40.000000" FREE_MAX="9999" FREE_MIN="-9999" RESULT="73.680000"/>
+			</EX>
+		</PORT>
+	</TEMP>
+	<TEMP VALUE="1" CAPTION="0">
+		<PORT VALUE="Com-To-Even-ITU" PORT_VALUE="1-&gt;1">
+			<SC/>
+			<SC_RELATIVE/>
+			<EXFO/>
+			<EXFO_RELATIVE/>
+			<MEMSVOA/>
+			<MEMSVOA_RELATIVE/>
+		</PORT>
+		<PORT VALUE="Com-To-Odd-ITU" PORT_VALUE="1-&gt;2">
+			<SC/>
+			<SC_RELATIVE/>
+			<EXFO/>
+			<EXFO_RELATIVE/>
+			<MEMSVOA/>
+			<MEMSVOA_RELATIVE/>
+		</PORT>
+	</TEMP>
+	<TEMP VALUE="2" CAPTION="70">
+		<PORT VALUE="Com-To-Even-ITU" PORT_VALUE="1-&gt;1">
+			<SC/>
+			<SC_RELATIVE/>
+			<EXFO/>
+			<EXFO_RELATIVE/>
+			<MEMSVOA/>
+			<MEMSVOA_RELATIVE/>
+		</PORT>
+		<PORT VALUE="Com-To-Odd-ITU" PORT_VALUE="1-&gt;2">
+			<SC/>
+			<SC_RELATIVE/>
+			<EXFO/>
+			<EXFO_RELATIVE/>
+			<MEMSVOA/>
+			<MEMSVOA_RELATIVE/>
+		</PORT>
+	</TEMP>
+	<WDM>
+		<Temperature value="room">
+			<Com-To-Even value="ITU" DataSrc="Com-To-Even" RowIndex="1" ChannelType="50G">
+				<MaxIL basedcenter="ITU" Caption="FinalScan" passband="8" MIN="0.000000" MAX="1.200000" ItemType="8164Scan" ChannelItemsIndex="1" desc="MaxIL(148a5e6d)" RESULT="0.723000"/>
+				<MinIL basedcenter="ITU" Caption="FinalScan" passband="8" MIN="0.000000" MAX="1.200000" ItemType="8164Scan" ChannelItemsIndex="3" desc="MinIL(e654f393)" RESULT="0.593000"/>
+				<Ripple basedcenter="ITU" Caption="FinalScan" passband="10" MIN="0.000000" MAX="0.300000" ItemType="8164Scan" ChannelItemsIndex="3" desc="Ripple(1ef41ccb)" RESULT="0.089000"/>
+				<PDL basedcenter="ITU" Caption="FinalScan" passband="10" MIN="0.000000" MAX="0.150000" ItemType="8164Scan" ChannelItemsIndex="2" desc="PDL(a63b3936)" RESULT="0.082000"/>
+				<Shift basedcenter="ITU" Caption="FinalScan" passband="8" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="-3.000000" MAX="3.000000" ItemType="SWSScan" ChannelItemsIndex="1" desc="Shift(b0e8af65)" RESULT="-0.434000"/>
+				<Uniformity basedcenter="ITU" Caption="FinalScan" passband="10" MIN="0.000000" MAX="0.300000" ItemType="8164Scan" ChannelItemsIndex="4" desc="Uniformity(48ac5def)" RESULT="0.042000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="4" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="6" desc="Adj_Iso(81617029)" RESULT="29.603000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="6.25" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="7" desc="Adj_Iso(d5d927fb)" RESULT="29.412000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="8" MIN="0.000000" MAX="150.000000" ItemType="8164Scan" ChannelItemsIndex="1" desc="Adj_Iso(ae1afc6e)" RESULT="29.412000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="10" MIN="24.500000" MAX="40.000000" ItemType="8164Scan" ChannelItemsIndex="5" desc="Adj_Iso(2f165776)" RESULT="28.691000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="10" desc="Adj_Iso(3a825d06)" RESULT="24.336000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="17" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="11" desc="Adj_Iso(418f9e5a)" RESULT="14.110000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="0.5" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="12" desc="Crosstalk(615e2ee2)" RESULT="20.140000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="1.0" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="13" desc="Crosstalk(f7569a92)" RESULT="21.661000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="3.0" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="14" desc="Crosstalk(cf09025d)" RESULT="24.723000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="10" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="15" desc="Crosstalk(3503cc34)" RESULT="30.727000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="17.5" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="16" desc="Crosstalk(b0716925)" RESULT="34.528000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="20" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="17" desc="Crosstalk(6028c187)" RESULT="35.715000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="25" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="17" desc="Crosstalk(15bd2a74)" RESULT="37.923000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="0.5" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="30.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="18" desc="Passband(a5550731)" RESULT="41.017000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="1.0" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="30.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="19" desc="Passband(4f6dce5f)" RESULT="44.109000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="3.0" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="40.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="20" desc="Passband(e05c53a5)" RESULT="50.273000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="10" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="40.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="22" desc="Passband(7841525a)" RESULT="60.671000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="17.5" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="40.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="22" desc="Passband(a1c6cd2b)" RESULT="68.124000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="20" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="40.000000" MAX="150.000000" ItemType="8164Scan" ChannelItemsIndex="1" desc="Passband(4c7851d8)" RESULT="70.243000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="25" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="40.000000" MAX="150.000000" ItemType="8164Scan" ChannelItemsIndex="2" desc="Passband(96e2b3fb)" RESULT="74.014000"/>
+			</Com-To-Even>
+			<Com-To-Odd value="ITU" DataSrc="Com-To-Odd" RowIndex="1" ChannelType="50G">
+				<MaxIL basedcenter="ITU" Caption="FinalScan" passband="8" MIN="0.000000" MAX="1.200000" ItemType="8164Scan" ChannelItemsIndex="1" desc="MaxIL(148a5e6d)" RESULT="0.608000"/>
+				<MinIL basedcenter="ITU" Caption="FinalScan" passband="8" MIN="0.000000" MAX="1.200000" ItemType="8164Scan" ChannelItemsIndex="3" desc="MinIL(e654f393)" RESULT="0.426000"/>
+				<Ripple basedcenter="ITU" Caption="FinalScan" passband="10" MIN="0.000000" MAX="0.300000" ItemType="8164Scan" ChannelItemsIndex="3" desc="Ripple(1ef41ccb)" RESULT="0.130000"/>
+				<PDL basedcenter="ITU" Caption="FinalScan" passband="10" MIN="0.000000" MAX="0.150000" ItemType="8164Scan" ChannelItemsIndex="2" desc="PDL(a63b3936)" RESULT="0.125000"/>
+				<Shift basedcenter="ITU" Caption="FinalScan" passband="8" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="-3.000000" MAX="3.000000" ItemType="SWSScan" ChannelItemsIndex="1" desc="Shift(b0e8af65)" RESULT="-0.482000"/>
+				<Uniformity basedcenter="ITU" Caption="FinalScan" passband="10" MIN="0.000000" MAX="0.300000" ItemType="8164Scan" ChannelItemsIndex="4" desc="Uniformity(48ac5def)" RESULT="0.071000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="4" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="6" desc="Adj_Iso(81617029)" RESULT="28.509000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="6.25" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="7" desc="Adj_Iso(d5d927fb)" RESULT="28.334000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="8" MIN="0.000000" MAX="150.000000" ItemType="8164Scan" ChannelItemsIndex="1" desc="Adj_Iso(ae1afc6e)" RESULT="28.334000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="10" MIN="24.500000" MAX="40.000000" ItemType="8164Scan" ChannelItemsIndex="5" desc="Adj_Iso(2f165776)" RESULT="28.192000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="10" desc="Adj_Iso(3a825d06)" RESULT="24.273000"/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="17" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="11" desc="Adj_Iso(418f9e5a)" RESULT="14.262000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="0.5" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="12" desc="Crosstalk(615e2ee2)" RESULT="19.229000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="1.0" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="13" desc="Crosstalk(f7569a92)" RESULT="20.997000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="3.0" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="14" desc="Crosstalk(cf09025d)" RESULT="24.335000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="10" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="15" desc="Crosstalk(3503cc34)" RESULT="30.510000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="17.5" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="16" desc="Crosstalk(b0716925)" RESULT="34.526000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="20" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="17" desc="Crosstalk(6028c187)" RESULT="35.735000"/>
+				<Half_Clean_Passband basedcenter="ITU" Caption="FinalScan" passband="25" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="0.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="17" desc="Crosstalk(15bd2a74)" RESULT="38.024000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="0.5" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="30.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="18" desc="Passband(a5550731)" RESULT="39.495000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="1.0" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="30.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="19" desc="Passband(4f6dce5f)" RESULT="43.021000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="3.0" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="40.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="20" desc="Passband(e05c53a5)" RESULT="49.625000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="10" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="40.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="22" desc="Passband(7841525a)" RESULT="60.336000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="17.5" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="40.000000" MAX="150.000000" ItemType="SWSScan" ChannelItemsIndex="22" desc="Passband(a1c6cd2b)" RESULT="67.795000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="20" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="40.000000" MAX="150.000000" ItemType="8164Scan" ChannelItemsIndex="1" desc="Passband(4c7851d8)" RESULT="69.900000"/>
+				<Passband basedcenter="ITU" Caption="FinalScan" passband="25" depth="0.5" bandtype="clean" linefittype="polymal" order="-1" unit="GHz" MIN="40.000000" MAX="150.000000" ItemType="8164Scan" ChannelItemsIndex="2" desc="Passband(96e2b3fb)" RESULT="73.680000"/>
+			</Com-To-Odd>
+		</Temperature>
+	</WDM>
+</AMTS>

@@ -1,0 +1,271 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <SccProjectName />
+    <SccLocalPath />
+    <Keyword>MFCProj</Keyword>
+    <ProjectGuid>{75A55B1E-392C-4FCE-84E0-9B9F9C92D457}</ProjectGuid>
+    <WindowsTargetPlatformVersion>8.1</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v140_xp</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v140_xp</PlatformToolset>
+    <UseOfMfc>Dynamic</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.Cpp.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>../bin</OutDir>
+    <IntDir>../bin</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+    <TargetName>WSSAutoTestSystem</TargetName>
+    <IncludePath>../include;$(IncludePath)</IncludePath>
+    <LibraryPath>../lib;$(LibraryPath)</LibraryPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>../bin</OutDir>
+    <IntDir>../bin</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+    <IncludePath>../include;$(IncludePath)</IncludePath>
+    <LibraryPath>../lib;$(LibraryPath)</LibraryPath>
+    <TargetName>WSSAutoTestSystem</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <StringPooling>true</StringPooling>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <Optimization>MaxSpeed</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AssemblerListingLocation>.\Release\</AssemblerListingLocation>
+      <BrowseInformation>true</BrowseInformation>
+      <PrecompiledHeaderOutputFile>.\Release\WSSAutoTestSystem.pch</PrecompiledHeaderOutputFile>
+      <PrecompiledHeader />
+      <ObjectFileName>.\Release\</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release\</ProgramDataBaseFileName>
+    </ClCompile>
+    <Midl>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <TypeLibraryName>.\Release\WSSAutoTestSystem.tlb</TypeLibraryName>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Release\WSSAutoTestSystem.bsc</OutputFile>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <SubSystem>Windows</SubSystem>
+      <OutputFile>../bin/WSSAutoTestSystem_release.exe</OutputFile>
+      <AdditionalDependencies>Gpib-32.obj;USL.TTR.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <FunctionLevelLinking>false</FunctionLevelLinking>
+      <Optimization>Disabled</Optimization>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <WarningLevel>Level3</WarningLevel>
+      <MinimalRebuild>true</MinimalRebuild>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_WINDOWS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AssemblerListingLocation>.\Debug\</AssemblerListingLocation>
+      <BrowseInformation>true</BrowseInformation>
+      <PrecompiledHeaderOutputFile>.\Debug\WSSAutoTestSystem.pch</PrecompiledHeaderOutputFile>
+      <ObjectFileName>.\Debug\</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug\</ProgramDataBaseFileName>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+    </ClCompile>
+    <Midl>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <TypeLibraryName>.\Debug\WSSAutoTestSystem.tlb</TypeLibraryName>
+      <MkTypLibCompatible>true</MkTypLibCompatible>
+      <TargetEnvironment>Win32</TargetEnvironment>
+    </Midl>
+    <ResourceCompile>
+      <Culture>0x0804</Culture>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+    </ResourceCompile>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Debug\WSSAutoTestSystem.bsc</OutputFile>
+    </Bscmake>
+    <Link>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <SubSystem>Windows</SubSystem>
+      <OutputFile>../bin/WSSAutoTestSystem.exe</OutputFile>
+      <AdditionalDependencies>Gpib-32.obj;USL.TTR.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <ImageHasSafeExceptionHandlers>false</ImageHasSafeExceptionHandlers>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="AccessSQLCtrl.cpp" />
+    <ClCompile Include="BasicClass.cpp" />
+    <ClCompile Include="CD_Test.cpp" />
+    <ClCompile Include="ColorListBox.cpp" />
+    <ClCompile Include="ColorText_Static.cpp" />
+    <ClCompile Include="DataHandleDlg.cpp" />
+    <ClCompile Include="DataManage.cpp" />
+    <ClCompile Include="DefStatic.cpp" />
+    <ClCompile Include="excel.cpp" />
+    <ClCompile Include="font.cpp" />
+    <ClCompile Include="GraphDlg.cpp" />
+    <ClCompile Include="InputSN.cpp" />
+    <ClCompile Include="Login.cpp" />
+    <ClCompile Include="LogInfoDlg.cpp" />
+    <ClCompile Include="MainFrm.cpp" />
+    <ClCompile Include="mylist.cpp" />
+    <ClCompile Include="MyMenu.cpp" />
+    <ClCompile Include="MyPropertySheet.cpp" />
+    <ClCompile Include="ntgraph.cpp" />
+    <ClCompile Include="op8169.cpp" />
+    <ClCompile Include="OpComm.cpp" />
+    <ClCompile Include="OpCommModBus.cpp" />
+    <ClCompile Include="picture.cpp" />
+    <ClCompile Include="ProgStatusBar.cpp" />
+    <ClCompile Include="QuickEdit.cpp" />
+    <ClCompile Include="QuickList.cpp" />
+    <ClCompile Include="Specshoose.cpp" />
+    <ClCompile Include="StdAfx.cpp" />
+    <ClCompile Include="SWSDriver.cpp" />
+    <ClCompile Include="SWSOperDlg.cpp" />
+    <ClCompile Include="SWSScanDlg.cpp" />
+    <ClCompile Include="TasFuntion.cpp" />
+    <ClCompile Include="TestItemView.cpp" />
+    <ClCompile Include="TestStepDlg.cpp" />
+    <ClCompile Include="TreeInfoView.cpp" />
+    <ClCompile Include="WSSAutoTestSystem.cpp" />
+    <ClCompile Include="WSSAutoTestSystemDoc.cpp" />
+    <ClCompile Include="WSSAutoTestSystemView.cpp" />
+    <ClCompile Include="XMLControl.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="WSSAutoTestSystem.rc" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\include\excel.h" />
+    <ClInclude Include="..\include\userdefined.h" />
+    <ClInclude Include="AccessSQLCtrl.h" />
+    <ClInclude Include="BasicClass.h" />
+    <ClInclude Include="CD_Test.h" />
+    <ClInclude Include="ColorListBox.h" />
+    <ClInclude Include="ColorText_Static.h" />
+    <ClInclude Include="DataHandleDlg.h" />
+    <ClInclude Include="DataManage.h" />
+    <ClInclude Include="DefStatic.h" />
+    <ClInclude Include="font.h" />
+    <ClInclude Include="GraphDlg.h" />
+    <ClInclude Include="Login.h" />
+    <ClInclude Include="LogInfoDlg.h" />
+    <ClInclude Include="MainFrm.h" />
+    <ClInclude Include="mylist.h" />
+    <ClInclude Include="MyMenu.h" />
+    <ClInclude Include="MyPropertySheet.h" />
+    <ClInclude Include="ntgraph.h" />
+    <ClInclude Include="op8169.h" />
+    <ClInclude Include="OpComm.h" />
+    <ClInclude Include="OpCommModBus.h" />
+    <ClInclude Include="picture.h" />
+    <ClInclude Include="ProgStatusBar.h" />
+    <ClInclude Include="QuickEdit.h" />
+    <ClInclude Include="QuickList.h" />
+    <ClInclude Include="StdAfx.h" />
+    <ClInclude Include="SWSDriver.h" />
+    <ClInclude Include="SWSOperDlg.h" />
+    <ClInclude Include="SWSScanDlg.h" />
+    <ClInclude Include="TasFuntion.h" />
+    <ClInclude Include="TestItemView.h" />
+    <ClInclude Include="TestStepDlg.h" />
+    <ClInclude Include="TreeInfoView.h" />
+    <ClInclude Include="WSSAutoTestSystem.h" />
+    <ClInclude Include="WSSAutoTestSystemDoc.h" />
+    <ClInclude Include="WSSAutoTestSystemView.h" />
+    <ClInclude Include="XMLControl.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\!RABBIT G.ICO" />
+    <Image Include="res\bmp00001.bmp" />
+    <Image Include="res\GR 046.ico" />
+    <Image Include="res\icon1.ico" />
+    <Image Include="res\icon10.ico" />
+    <Image Include="res\icon11.ico" />
+    <Image Include="res\icon12.ico" />
+    <Image Include="res\icon18.ico" />
+    <Image Include="res\icon19.ico" />
+    <Image Include="res\icon20.ico" />
+    <Image Include="res\icon6.ico" />
+    <Image Include="res\icon7.ico" />
+    <Image Include="res\icon8.ico" />
+    <Image Include="res\icon9.ico" />
+    <Image Include="res\MMFSparse.ico" />
+    <Image Include="res\s.ico" />
+    <Image Include="res\SchedLab.ico" />
+    <Image Include="res\settings.ico" />
+    <Image Include="res\shell32.dll#274.ico" />
+    <Image Include="res\ss.ico" />
+    <Image Include="res\TcpScan.ico" />
+    <Image Include="res\Toolbar.bmp" />
+    <Image Include="res\toolbar1.bmp" />
+    <Image Include="res\WSSAutoTestSystem.ico" />
+    <Image Include="res\WSSAutoTestSystemDoc.ico" />
+    <Image Include="res\工具面横条.bmp" />
+    <Image Include="res\登录.bmp" />
+    <Image Include="res\视频界面横条.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="res\WSSAutoTestSystem.rc2" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="ReadMe.txt" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <ProjectExtensions>
+    <VisualStudio>
+      <UserProperties RESOURCE_FILE="WSSAutoTestSystem.rc" />
+    </VisualStudio>
+  </ProjectExtensions>
+</Project>

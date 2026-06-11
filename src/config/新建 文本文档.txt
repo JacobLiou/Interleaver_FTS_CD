@@ -1,0 +1,26 @@
+      	char chrFilename[128];  
+double inputFSR;
+	double start_freq;
+	DWORD num_fiber;
+	DWORD  fiber_common_special;
+	DWORD  type_new_old;
+	DWORD  new_old_exchange;
+
+	double	dblIL;	
+	double	dblUniforminty;
+	double	dblPDL;
+	double	dblRipple;
+	double	dblMinShift;
+	double	dblMaxShift;
+        double dblFSR;
+
+	double	dblAdjISO[6];
+
+	double	dblCrossTalkMin[6];
+
+	double	dblPassBWMin[7];
+
+
+	double	dblPassBWMin_half[7];
+
+CFOIC00004378

@@ -1,0 +1,21 @@
+10,1
+17,60,100,0
+CCF,,20,0.5,,,
+ITU Shift,,20,0.5,,,
+MAX IL,ITU,20,,,,
+MIN IL,ITU,20,,,,
+PDL,ITU,20,,,,
+Ripple,ITU,20,,,,
+Adj Iso,ITU,8,,,,
+Adj Iso,ITU,10,,,,
+Adj Iso,ITU,20,,,,
+GD Ripple,ITU,15,,,,1
+GD Ripple,ITU,20,,,,1
+GD Ripple,ITU,25,,,,1
+GD Slope,ITU,20,,,,
+Worst CD,ITU,15,,,,
+Worst CD,ITU,20,,,,
+Passband,ITU,20,3,clean,,
+Passband,ITU,20,0.5,clean,,
+Stopband,ITU,20,0.5,,,
+PMD,ITU,20,,,,

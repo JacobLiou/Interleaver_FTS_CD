@@ -1,0 +1,1033 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// Chinese (P.R.C.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_CHS)
+#ifdef _WIN32
+LANGUAGE LANG_CHINESE, SUBLANG_CHINESE_SIMPLIFIED
+#pragma code_page(936)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#define _AFX_NO_SPLITTER_RESOURCES\r\n"
+    "#define _AFX_NO_OLE_RESOURCES\r\n"
+    "#define _AFX_NO_TRACKER_RESOURCES\r\n"
+    "#define _AFX_NO_PROPERTY_RESOURCES\r\n"
+    "\r\n"
+    "#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)\r\n"
+    "#ifdef _WIN32\r\n"
+    "LANGUAGE 9, 1\r\n"
+    "#pragma code_page(1252)\r\n"
+    "#endif //_WIN32\r\n"
+    "#include ""res\\WSSAutoTestSystem.rc2""  // non-Microsoft Visual C++ edited resources\r\n"
+    "#include ""afxres.rc""         // Standard components\r\n"
+    "#endif\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DLG_LOGIN DIALOG DISCARDABLE  0, 0, 301, 153
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "登录系统"
+FONT 10, "System"
+BEGIN
+    CONTROL         131,IDC_STATIC,"Static",SS_BITMAP,7,7,71,139
+    CONTROL         "List1",IDC_LIST1,"SysListView32",LVS_SINGLESEL | 
+                    WS_BORDER | WS_TABSTOP,80,7,214,105
+    PUSHBUTTON      "登录",IDC_CONFIRM,197,124,43,14,BS_FLAT
+    PUSHBUTTON      "取消",IDC_CANCEL,247,123,43,14,BS_FLAT
+    LTEXT           "登录密码",IDC_STATIC,83,135,33,8
+    LTEXT           "用户名称",IDC_STATIC,85,117,33,8
+    EDITTEXT        IDC_EDIT_PASSWORD,121,133,61,12,ES_PASSWORD | 
+                    ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT_USER,122,115,60,12,ES_AUTOHSCROLL
+END
+
+IDD_DLG_LOGINFO DIALOG DISCARDABLE  0, 0, 308, 207
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Log日志"
+FONT 10, "System"
+BEGIN
+    LISTBOX         IDC_LIST,7,7,294,193,LBS_OWNERDRAWVARIABLE | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | WS_VSCROLL | 
+                    WS_HSCROLL | WS_TABSTOP
+END
+
+IDD_DLG_GRAPH DIALOG DISCARDABLE  0, 0, 253, 148
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "图形显示"
+FONT 10, "System"
+BEGIN
+    CONTROL         "",IDC_NTGRAPHCTRL1,
+                    "{C9FE01C2-2746-479B-96AB-E0BE9931B018}",WS_TABSTOP,10,
+                    10,89,51
+    CONTROL         "",IDC_NTGRAPHCTRL2,
+                    "{C9FE01C2-2746-479B-96AB-E0BE9931B018}",WS_TABSTOP,118,
+                    7,89,51
+    CONTROL         "",IDC_NTGRAPHCTRL3,
+                    "{C9FE01C2-2746-479B-96AB-E0BE9931B018}",WS_TABSTOP,7,75,
+                    89,51
+    CONTROL         "",IDC_NTGRAPHCTRL4,
+                    "{C9FE01C2-2746-479B-96AB-E0BE9931B018}",WS_TABSTOP,118,
+                    73,89,51
+END
+
+IDD_ABOUTBOX DIALOG DISCARDABLE  0, 0, 235, 55
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "About WSSAutoTestSystem"
+FONT 8, "MS Sans Serif"
+BEGIN
+    ICON            IDR_MAINFRAME,IDC_STATIC,11,17,20,20
+    LTEXT           "WSSAutoTestSystem Version 1.0",IDC_STATIC,40,10,119,8,
+                    SS_NOPREFIX
+    LTEXT           "Copyright (C) 2013",IDC_STATIC,40,25,119,8
+    DEFPUSHBUTTON   "OK",IDOK,178,7,50,14,WS_GROUP
+END
+
+IDD_WSSAUTOTESTSYSTEM_FORM DIALOG DISCARDABLE  0, 0, 320, 200
+STYLE WS_CHILD
+FONT 8, "MS Sans Serif"
+BEGIN
+    //CONTROL         "",IDC_OP8169CTRL,"{D261C586-6F99-11D5-9509-00B0D016AD46}",
+                    //WS_TABSTOP,13,15,67,36
+END
+
+IDD_DLG_TESTSTEP DIALOG DISCARDABLE  0, 0, 187, 94
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "点测"
+FONT 10, "System"
+BEGIN
+    LTEXT           "Static",IDC_STATIC_TESTINFO,10,5,19,8
+    PUSHBUTTON      "保存数据",IDC_BTN_SAVE_DATA,10,75,50,14
+    CONTROL         "List1",IDC_LIST,"SysListView32",LVS_REPORT | 
+                    LVS_SINGLESEL | LVS_NOLABELWRAP | LVS_EDITLABELS | 
+                    LVS_NOSORTHEADER | WS_BORDER | WS_TABSTOP,5,20,180,50
+END
+
+IDD_DLG_SWS_SCANMANAGER DIALOG DISCARDABLE  0, 0, 309, 171
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "SWS扫描"
+FONT 10, "System"
+BEGIN
+    LTEXT           "Static",IDC_STATIC_STEPINFO,25,5,19,8
+    CONTROL         "",IDC_NTGRAPHCTRL,
+                    "{C9FE01C2-2746-479B-96AB-E0BE9931B018}",WS_TABSTOP,10,
+                    10,125,75
+    GROUPBOX        "Channels",IDC_STATIC_GROUP,5,90,95,75
+    LISTBOX         IDC_LIST_LIST_CHANNEL,10,100,25,60,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    LISTBOX         IDC_LIST_SELEC_CHANNEL,70,100,25,60,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      ">",IDC_BTN_SIGLE_IN,44,98,16,10
+    PUSHBUTTON      ">>",IDC_BTN_ALL_IN,44,111,16,10
+    PUSHBUTTON      "更新",IDC_BTN_ALL_REFESH,40,125,25,10
+    PUSHBUTTON      "<",IDC_BTN_SIGLE_OUT,45,138,16,10
+    PUSHBUTTON      "<<",IDC_BTN_ALL_OUT,45,151,16,10
+    LTEXT           "可用通道",IDC_STATIC_AVILABALE_CH,115,100,33,8
+    LTEXT           "选择通道",IDC_STATIC_SELECT_CH,115,120,33,8
+END
+
+IDD_DLG_SWS_OPER DIALOG DISCARDABLE  0, 0, 194, 111
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "扫描操作"
+FONT 10, "System"
+BEGIN
+    CONTROL         "IL模式",IDC_RADIO_IL_MODULE,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,14,14,38,10
+    CONTROL         "PDL模式",IDC_RADIO_PDLMODULE,"Button",
+                    BS_AUTORADIOBUTTON,15,32,46,10
+    GROUPBOX        "配置",IDC_STATIC,5,0,185,60
+    GROUPBOX        "Axes Unit",IDC_STATIC,65,10,120,40
+    CONTROL         "nm",IDC_RADIO_X_NM,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,113,20,26,10
+    CONTROL         "GHz",IDC_RADIO_X_GHZ,"Button",BS_AUTORADIOBUTTON,143,20,
+                    30,10
+    LTEXT           "X-AXis:",IDC_STATIC,76,21,24,8
+    LTEXT           "Y-AXis:",IDC_STATIC,75,35,25,8
+    CONTROL         "dB",IDC_RADIO_Y_DB,"Button",BS_AUTORADIOBUTTON | 
+                    WS_GROUP,113,35,25,10
+    CONTROL         "Linear",IDC_RADIO_Y_LINEAR,"Button",BS_AUTORADIOBUTTON,
+                    143,35,37,10
+    PUSHBUTTON      "归零",IDC_BTN_REFERENCE,22,91,30,14
+    PUSHBUTTON      "扫描",IDC_BTN_SCAN,131,91,33,14
+    CONTROL         "Mux",IDC_RADIO_MUX,"Button",BS_AUTORADIOBUTTON,10,65,30,
+                    10
+    CONTROL         "DeMux",IDC_RADIO_DEMUX,"Button",BS_AUTORADIOBUTTON,50,
+                    65,39,10
+    PUSHBUTTON      "空扫",IDC_BTN_EMPTY_SCAN,73,91,33,14,NOT WS_VISIBLE
+    LTEXT           "测试温度",IDC_STATIC_TEST_TEMP,105,67,33,8
+    EDITTEXT        IDC_EDIT_TEMP,145,64,40,14,ES_AUTOHSCROLL
+END
+
+IDD_DLG_DATA_HANDLE DIALOG DISCARDABLE  0, 0, 200, 179
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "数据导表"
+FONT 10, "System"
+BEGIN
+    LTEXT           "测试温度",IDC_STATIC,5,6,33,8
+    EDITTEXT        IDC_EDIT_TEMP,43,3,40,14,ES_AUTOHSCROLL
+    PUSHBUTTON      "导表",IDC_BTN_REPORT,13,25,44,20
+    LISTBOX         IDC_LIST,147,92,38,55,LBS_OWNERDRAWVARIABLE | 
+                    LBS_HASSTRINGS | LBS_NOINTEGRALHEIGHT | LBS_EXTENDEDSEL | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "上传无纸化",IDC_BTN_SEND_PAPERLESS,63,25,45,20
+    PUSHBUTTON      "独立导表",IDC_BUTTON3,65,128,50,14
+    EDITTEXT        IDC_EDIT1,14,78,102,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT2,14,111,101,14,ES_AUTOHSCROLL
+    PUSHBUTTON      " 配置的ini",IDC_BUTTON4,13,60,50,14
+    PUSHBUTTON      "原始的数据文件",IDC_BUTTON5,14,95,91,14
+    PUSHBUTTON      "TDL",IDC_BUTTON6,66,60,42,14
+    CONTROL         "ChangeCH",IDC_CHECK2,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,14,132,50,10
+    PUSHBUTTON      "换线后检查",IDC_BUTTON7,127,63,45,20
+    CONTROL         "常温",IDC_CHECK_R,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,
+                    123,21,32,10
+    CONTROL         "高温",IDC_CHECK_H,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,
+                    123,35,32,10
+    CONTROL         "低温",IDC_CHECK_L,"Button",BS_AUTOCHECKBOX | WS_TABSTOP,
+                    123,48,32,10
+    CONTROL         "A",IDC_RADIO_A,"Button",BS_AUTORADIOBUTTON,117,98,20,10
+    CONTROL         "B",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,117,117,21,10
+END
+
+IDD_DLG_CDMANAGER DIALOG DISCARDABLE  0, 0, 531, 218
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "CD测试"
+FONT 16, "System"
+BEGIN
+    PUSHBUTTON      "CD测试",IDC_BUTTON1,18,189,50,14
+    PUSHBUTTON      "调节看图",IDC_BUTTON2,166,190,50,14
+    PUSHBUTTON      "上传无纸化",IDC_BUTTON4,234,189,50,14
+    CONTROL         "",IDC_NTGRAPH_FSR1,
+                    "{C9FE01C2-2746-479B-96AB-E0BE9931B018}",WS_TABSTOP,8,14,
+                    199,157
+    CONTROL         "",IDC_NTGRAPH_FSR2,
+                    "{C9FE01C2-2746-479B-96AB-E0BE9931B018}",WS_TABSTOP,305,
+                    15,214,157
+    LTEXT           "测试温度：",IDC_STATIC_setemp,89,176,39,8
+    EDITTEXT        IDC_EDIT_settemp,149,176,40,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT1_DCM1,224,174,78,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT2_DCM2,338,175,70,14,ES_AUTOHSCROLL
+    LTEXT           "DCM1:",IDC_STATIC_DCM1,197,176,23,8
+    LTEXT           "DCM2:",IDC_STATIC_DCM2,308,176,23,8
+    COMBOBOX        IDC_COMBO1,428,175,66,42,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_cdoffset,230,32,49,14,ES_AUTOHSCROLL | 
+                    WS_DISABLED
+    LTEXT           "CDmax_Offst:",IDC_STATIC_cdoffset,230,19,46,8
+    LTEXT           "Max_IL",IDC_STATIC_maxil,230,56,25,8
+    EDITTEXT        IDC_EDIT_IL,229,69,48,14,ES_AUTOHSCROLL | WS_DISABLED
+    LTEXT           "WL:",IDC_STATIC_wl,230,93,14,8
+    EDITTEXT        IDC_EDIT_wl,230,106,47,14,ES_AUTOHSCROLL | WS_DISABLED
+END
+
+IDD_DIALOG_spec DIALOG DISCARDABLE  0, 0, 271, 182
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION
+FONT 10, "System"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,208,155,50,14
+    LTEXT           "SPEC:",IDC_STATIC,41,13,29,8
+    LTEXT           "产品信息",IDC_STATIC,135,13,110,8
+    CONTROL         "Radio1",IDC_RADIO1,"Button",BS_AUTORADIOBUTTON,17,52,
+                    102,10
+    CONTROL         "Radio2",IDC_RADIO2,"Button",BS_AUTORADIOBUTTON,17,65,
+                    106,10
+    CONTROL         "Radio3",IDC_RADIO3,"Button",BS_AUTORADIOBUTTON,17,78,
+                    106,10
+    CONTROL         "Radio4",IDC_RADIO4,"Button",BS_AUTORADIOBUTTON,17,91,
+                    109,10
+    CONTROL         "Radio5",IDC_RADIO5,"Button",BS_AUTORADIOBUTTON,17,104,
+                    105,10
+    CONTROL         "Radio6",IDC_RADIO6,"Button",BS_AUTORADIOBUTTON,17,117,
+                    103,10
+    CONTROL         "Radio7",IDC_RADIO7,"Button",BS_AUTORADIOBUTTON,17,130,
+                    103,10
+    CONTROL         "Radio8",IDC_RADIO8,"Button",BS_AUTORADIOBUTTON,17,143,
+                    101,10
+    LTEXT           "Static1",IDC_STATIC_1,134,52,87,8
+    LTEXT           "Static2",IDC_STATIC_2,135,65,98,8
+    LTEXT           "Static3",IDC_STATIC_3,135,78,100,8
+    LTEXT           "Static4",IDC_STATIC_4,135,91,101,8
+    LTEXT           "Static5",IDC_STATIC_5,135,104,112,8
+    LTEXT           "Static6",IDC_STATIC_6,135,117,105,8
+    LTEXT           "Static7",IDC_STATIC_7,135,130,120,8
+    LTEXT           "Static8",IDC_STATIC_8,135,144,100,8
+    LTEXT           "Static9",IDC_STATIC_9,17,30,86,8
+    LTEXT           "Static10",IDC_STATIC_10,133,29,103,8
+END
+
+IDD_DLG_SN DIALOG DISCARDABLE  0, 0, 418, 221
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "预匹配SN"
+FONT 10, "System"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,346,148,50,14
+    GROUPBOX        "COER",IDC_STATIC,16,7,153,207
+    LTEXT           "SN1:",IDC_STATIC,23,21,17,8
+    EDITTEXT        IDC_EDIT3,67,19,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT4,67,36,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT5,67,53,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT6,67,71,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT7,67,88,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT8,67,106,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT9,67,124,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT10,67,138,76,14,ES_AUTOHSCROLL
+    LTEXT           "SN2:",IDC_STATIC,23,40,17,8
+    LTEXT           "SN3:",IDC_STATIC,23,57,17,8
+    LTEXT           "SN4:",IDC_STATIC,23,76,17,8
+    LTEXT           "SN5:",IDC_STATIC,23,93,17,8
+    LTEXT           "SN6:",IDC_STATIC,23,112,17,8
+    LTEXT           "SN7:",IDC_STATIC,23,129,17,8
+    LTEXT           "SN8:",IDC_STATIC,23,144,17,8
+    GROUPBOX        "DCM1",IDC_STATIC,178,8,152,206
+    LTEXT           "SN1:",IDC_STATIC,185,19,17,8
+    EDITTEXT        IDC_EDIT13,229,17,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT14,229,34,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT15,229,51,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT16,229,69,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT17,229,86,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT18,229,104,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT19,229,122,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT20,229,140,76,14,ES_AUTOHSCROLL
+    LTEXT           "SN2:",IDC_STATIC,185,38,17,8
+    LTEXT           "SN3:",IDC_STATIC,185,55,17,8
+    LTEXT           "SN4:",IDC_STATIC,185,74,17,8
+    LTEXT           "SN5:",IDC_STATIC,185,91,17,8
+    LTEXT           "SN6:",IDC_STATIC,185,110,17,8
+    LTEXT           "SN7:",IDC_STATIC,185,127,17,8
+    LTEXT           "SN8:",IDC_STATIC,185,144,17,8
+    LTEXT           "DCM合并数：",IDC_STATIC,340,15,49,8
+    EDITTEXT        IDC_EDIT21,339,28,40,14,ES_AUTOHSCROLL | WS_DISABLED
+    LTEXT           "CORE导表PN",IDC_STATIC,336,76,46,8
+    EDITTEXT        IDC_EDIT22,337,94,68,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT23,67,154,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT24,67,168,76,14,ES_AUTOHSCROLL
+    LTEXT           "SN9:",IDC_STATIC,23,159,17,8
+    LTEXT           "SN10:",IDC_STATIC,23,174,21,8
+    EDITTEXT        IDC_EDIT25,229,159,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT26,229,173,76,14,ES_AUTOHSCROLL
+    LTEXT           "SN9:",IDC_STATIC,185,164,17,8
+    LTEXT           "SN10:",IDC_STATIC,185,179,21,8
+END
+
+IDD_DLG_Spec DIALOG DISCARDABLE  0, 0, 499, 251
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "Spec区分"
+FONT 10, "System"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,216,194,50,14
+    GROUPBOX        "COER",IDC_STATIC,16,7,265,185
+    LTEXT           "SN1:",IDC_STATIC,23,21,17,8
+    EDITTEXT        IDC_EDIT3,67,19,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT4,67,36,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT5,67,53,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT6,67,71,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT7,67,88,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT8,67,106,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT9,67,124,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT10,67,138,76,14,ES_AUTOHSCROLL
+    LTEXT           "SN2:",IDC_STATIC,23,40,17,8
+    LTEXT           "SN3:",IDC_STATIC,23,57,17,8
+    LTEXT           "SN4:",IDC_STATIC,23,76,17,8
+    LTEXT           "SN5:",IDC_STATIC,23,93,17,8
+    LTEXT           "SN6:",IDC_STATIC,23,112,17,8
+    LTEXT           "SN7:",IDC_STATIC,23,129,17,8
+    LTEXT           "SN8:",IDC_STATIC,23,144,17,8
+    LTEXT           "SN11:",IDC_STATIC,151,19,21,8
+    EDITTEXT        IDC_EDIT13,195,17,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT14,195,34,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT15,195,51,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT16,195,69,75,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT17,195,86,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT18,195,104,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT19,195,122,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT20,195,140,76,14,ES_AUTOHSCROLL
+    LTEXT           "SN12:",IDC_STATIC,151,38,21,8
+    LTEXT           "SN13:",IDC_STATIC,151,55,21,8
+    LTEXT           "SN14:",IDC_STATIC,151,74,21,8
+    LTEXT           "SN15:",IDC_STATIC,151,91,21,8
+    LTEXT           "SN16:",IDC_STATIC,151,110,21,8
+    LTEXT           "SN17:",IDC_STATIC,151,127,21,8
+    LTEXT           "SN18:",IDC_STATIC,151,144,21,8
+    LTEXT           "需求个数：",IDC_STATIC,446,16,41,8
+    LTEXT           "SPEC名称",IDC_STATIC,317,14,35,8
+    EDITTEXT        IDC_EDIT22,443,27,48,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT23,67,154,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT24,67,168,76,14,ES_AUTOHSCROLL
+    LTEXT           "SN9:",IDC_STATIC,23,159,17,8
+    LTEXT           "SN10:",IDC_STATIC,23,174,21,8
+    EDITTEXT        IDC_EDIT25,195,157,76,14,ES_AUTOHSCROLL
+    EDITTEXT        IDC_EDIT26,195,171,76,14,ES_AUTOHSCROLL
+    LTEXT           "SN19:",IDC_STATIC,151,161,21,8
+    LTEXT           "SN20:",IDC_STATIC,151,174,21,8
+    LTEXT           "SPEC1:",IDC_STATIC,285,32,25,8
+    EDITTEXT        IDC_EDIT28,443,47,48,14,ES_AUTOHSCROLL
+    LTEXT           "SPEC2:",IDC_STATIC,285,52,25,8
+    EDITTEXT        IDC_EDIT30,443,67,48,14,ES_AUTOHSCROLL
+    LTEXT           "SPEC3:",IDC_STATIC,285,72,25,8
+    EDITTEXT        IDC_EDIT32,443,88,48,14,ES_AUTOHSCROLL
+    LTEXT           "SPEC4:",IDC_STATIC,285,93,25,8
+    EDITTEXT        IDC_EDIT34,443,109,48,14,ES_AUTOHSCROLL
+    LTEXT           "SPEC5:",IDC_STATIC,285,114,25,8
+    LISTBOX         IDC_LIST1,287,129,166,115,LBS_SORT | 
+                    LBS_NOINTEGRALHEIGHT | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO1,316,29,117,62,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO2,316,49,117,60,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO3,316,68,117,50,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO4,316,89,117,61,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_COMBO5,316,109,117,56,CBS_DROPDOWN | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "获取SPEC号",IDC_BUTTON_PN,99,195,50,14
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    IDD_DLG_LOGIN, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 294
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 146
+    END
+
+    IDD_DLG_LOGINFO, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 301
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 200
+    END
+
+    IDD_DLG_GRAPH, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 246
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 141
+    END
+
+    IDD_ABOUTBOX, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 228
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 48
+    END
+
+    IDD_WSSAUTOTESTSYSTEM_FORM, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 313
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 193
+    END
+
+    IDD_DLG_TESTSTEP, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 180
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 87
+    END
+
+    IDD_DLG_SWS_SCANMANAGER, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 302
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 164
+    END
+
+    IDD_DLG_SWS_OPER, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 187
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 104
+    END
+
+    IDD_DLG_DATA_HANDLE, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 193
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 172
+    END
+
+    IDD_DLG_CDMANAGER, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 524
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 211
+    END
+
+    IDD_DIALOG_spec, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 264
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 175
+    END
+
+    IDD_DLG_SN, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 411
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 214
+    END
+
+    IDD_DLG_Spec, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 244
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_ICON1               ICON    DISCARDABLE     "res\\icon1.ico"
+IDI_ICON2               ICON    DISCARDABLE     "res\\s.ico"
+IDI_ICON3               ICON    DISCARDABLE     "res\\ss.ico"
+IDI_ICON4               ICON    DISCARDABLE     "res\\!RABBIT G.ICO"
+IDI_ICON5               ICON    DISCARDABLE     "res\\GR 046.ico"
+IDI_ICON6               ICON    DISCARDABLE     "res\\icon6.ico"
+IDI_ICON7               ICON    DISCARDABLE     "res\\icon7.ico"
+IDI_ICON8               ICON    DISCARDABLE     "res\\icon8.ico"
+IDI_ICON9               ICON    DISCARDABLE     "res\\icon9.ico"
+IDI_ICON10              ICON    DISCARDABLE     "res\\icon10.ico"
+IDI_ICON11              ICON    DISCARDABLE     "res\\icon11.ico"
+IDI_ICON12              ICON    DISCARDABLE     "res\\icon12.ico"
+IDI_ICON13              ICON    DISCARDABLE     "res\\MMFSparse.ico"
+IDI_ICON14              ICON    DISCARDABLE     "res\\settings.ico"
+IDI_ICON15              ICON    DISCARDABLE     "res\\shell32.dll#274.ico"
+IDI_ICON16              ICON    DISCARDABLE     "res\\TcpScan.ico"
+IDI_ICON17              ICON    DISCARDABLE     "res\\SchedLab.ico"
+IDI_ICON18              ICON    DISCARDABLE     "res\\icon18.ico"
+IDI_ICON19              ICON    DISCARDABLE     "res\\icon19.ico"
+IDI_ICON20              ICON    DISCARDABLE     "res\\icon20.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_LOGIN               BITMAP  DISCARDABLE     "res\\登录.bmp"
+IDB_BITMAP1             BITMAP  DISCARDABLE     "res\\视频界面横条.bmp"
+IDR_MAINFRAME           BITMAP  DISCARDABLE     "res\\toolbar1.bmp"
+IDR_TOOLBAR             BITMAP  DISCARDABLE     "res\\bmp00001.bmp"
+IDB_BITMAP2             BITMAP  DISCARDABLE     "res\\工具面横条.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+IDR_MAINFRAME MENU DISCARDABLE 
+BEGIN
+    POPUP "信息管理"
+    BEGIN
+        MENUITEM "加载信息",                    IDC_LOAD_INFO
+    END
+    POPUP "测试管理"
+    BEGIN
+        MENUITEM "开始测试",                    ID_START_TESTING
+        MENUITEM "停止测试",                    ID_STOP_TESTING
+        MENUITEM "跳过测试",                    ID_SKIP_TESTING
+    END
+    POPUP "显示管理"
+    BEGIN
+        MENUITEM "显示图表",                    ID_SHOW_TABLE
+        MENUITEM "显示日志",                    ID_SHOW_LOG
+    END
+    POPUP "系统帮助"
+    BEGIN
+        MENUITEM "关于WSS测试系统",             ID_ABOUT
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_DLG_GRAPH DLGINIT
+BEGIN
+    IDC_NTGRAPHCTRL1, 0x376, 296, 0
+0x0000, 0x0000, 0x0000, 0x0001, 0x1266, 0x0000, 0x0a8b, 0x0000, 0x00c2, 
+0x0000, 0x5705, 0x5353, 0x3120, 0x0001, 0x0000, 0x0100, 0x0000, 0x0000, 
+0x0000, 0xadff, 0x005b, 0xe040, 0x00d0, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x8080, 0x0080, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0xffff, 0x00ff, 0x2502, 0x0267, 0x6725, 
+0x0000, 0x0000, 0x0000, 0x0101, 0xffff, 0x00ff, 0xffff, 0x00ff, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0xffff, 
+0x00ff, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0101, 0x0300, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 
+0x0151, 0x0000, 0x9000, 0x4401, 0x0142, 0x0500, 0x7241, 0x6169, 0xff6c, 
+0x0300, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 
+0x0000, 0x9000, 0xdc01, 0x017c, 0x0500, 0x7241, 0x6169, 0x006c, 0x5203, 
+0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 0x0001, 0x0000, 
+0x0190, 0x4244, 0x0001, 0x4105, 0x6972, 0x6c61, 0x0400, 0xe352, 0x910b, 
+0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x6c51, 0x0074, 0x0000, 0x0000, 
+0x0000, 0x5204, 0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 
+0x746c, 0x0000, 0x0000, 0x0000, 
+    IDC_NTGRAPHCTRL2, 0x376, 296, 0
+0x0000, 0x0000, 0x0000, 0x0001, 0x1266, 0x0000, 0x0a8b, 0x0000, 0x00c2, 
+0x0000, 0x5705, 0x5353, 0x3220, 0x0001, 0x0000, 0x0100, 0x0000, 0x0000, 
+0x0000, 0xadff, 0x005b, 0xe040, 0x00d0, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x8080, 0x0080, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0xffff, 0x00ff, 0x2502, 0x0267, 0x6725, 
+0x0000, 0x0000, 0x0000, 0x0101, 0xffff, 0x00ff, 0xffff, 0x00ff, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0xffff, 
+0x00ff, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0101, 0x0300, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 
+0x0151, 0x0000, 0x9000, 0x4401, 0x0142, 0x0500, 0x7241, 0x6169, 0xff6c, 
+0x0300, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 
+0x0000, 0x9000, 0xdc01, 0x017c, 0x0500, 0x7241, 0x6169, 0x006c, 0x5203, 
+0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 0x0001, 0x0000, 
+0x0190, 0x4244, 0x0001, 0x4105, 0x6972, 0x6c61, 0x0400, 0xe352, 0x910b, 
+0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x6c51, 0x0074, 0x0000, 0x0000, 
+0x0000, 0x5204, 0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 
+0x746c, 0x0000, 0x0000, 0x0000, 
+    IDC_NTGRAPHCTRL3, 0x376, 296, 0
+0x0000, 0x0000, 0x0000, 0x0001, 0x1266, 0x0000, 0x0a8b, 0x0000, 0x00c2, 
+0x0000, 0x5705, 0x5353, 0x3320, 0x0001, 0x0000, 0x0100, 0x0000, 0x0000, 
+0x0000, 0xadff, 0x005b, 0xe040, 0x00d0, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x8080, 0x0080, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0xffff, 0x00ff, 0x2502, 0x0267, 0x6725, 
+0x0000, 0x0000, 0x0000, 0x0101, 0xffff, 0x00ff, 0xffff, 0x00ff, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0xffff, 
+0x00ff, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0101, 0x0300, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 
+0x0151, 0x0000, 0x9000, 0x4401, 0x0142, 0x0500, 0x7241, 0x6169, 0xff6c, 
+0x0300, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 
+0x0000, 0x9000, 0xdc01, 0x017c, 0x0500, 0x7241, 0x6169, 0x006c, 0x5203, 
+0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 0x0001, 0x0000, 
+0x0190, 0x4244, 0x0001, 0x4105, 0x6972, 0x6c61, 0x0400, 0xe352, 0x910b, 
+0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x6c51, 0x0074, 0x0000, 0x0000, 
+0x0000, 0x5204, 0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 
+0x746c, 0x0000, 0x0000, 0x0000, 
+    IDC_NTGRAPHCTRL4, 0x376, 296, 0
+0x0000, 0x0000, 0x0000, 0x0001, 0x1266, 0x0000, 0x0a8b, 0x0000, 0x00c2, 
+0x0000, 0x5705, 0x5353, 0x3420, 0x0001, 0x0000, 0x0100, 0x0000, 0x0000, 
+0x0000, 0xadff, 0x005b, 0xe040, 0x00d0, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x8080, 0x0080, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0xffff, 0x00ff, 0x2502, 0x0267, 0x6725, 
+0x0000, 0x0000, 0x0000, 0x0101, 0xffff, 0x00ff, 0xffff, 0x00ff, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0xffff, 
+0x00ff, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0101, 0x0300, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 
+0x0151, 0x0000, 0x9000, 0x4401, 0x0142, 0x0500, 0x7241, 0x6169, 0xff6c, 
+0x0300, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 
+0x0000, 0x9000, 0xdc01, 0x017c, 0x0500, 0x7241, 0x6169, 0x006c, 0x5203, 
+0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 0x0001, 0x0000, 
+0x0190, 0x4244, 0x0001, 0x4105, 0x6972, 0x6c61, 0x0400, 0xe352, 0x910b, 
+0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x6c51, 0x0074, 0x0000, 0x0000, 
+0x0000, 0x5204, 0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 
+0x746c, 0x0000, 0x0000, 0x0000, 
+    0
+END
+
+IDD_WSSAUTOTESTSYSTEM_FORM DLGINIT
+BEGIN
+    /*IDC_OP8169CTRL, 0x376, 28, 0
+0x0000, 0x0000, 0x0000, 0x0001, 0x0a70, 0x0000, 0x052b, 0x0000, 0x0000, 
+0x0000, 0x0018, 0x0000, 0x0190, 0x0000, 
+    0*/
+END
+
+IDD_DLG_SWS_SCANMANAGER DLGINIT
+BEGIN
+    IDC_NTGRAPHCTRL, 0x376, 306, 0
+0x0000, 0x0000, 0x0000, 0x0001, 0x19d7, 0x0000, 0x0f81, 0x0000, 0x00c2, 
+0x0000, 0x4f06, 0x6c70, 0x6e69, 0x016b, 0x0000, 0x0000, 0x0201, 0x0000, 
+0x0200, 0xe600, 0xfae6, 0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x8000, 0x8080, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 0x0200, 0x6725, 0x2502, 
+0x0067, 0x0000, 0x0000, 0x0100, 0x0001, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0900, 0x6c45, 0x6d65, 0x6e65, 
+0x2d74, 0x0030, 0x0000, 0x0000, 0xffff, 0x00ff, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0101, 0x0300, 0xe352, 0x910b, 
+0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 0x0000, 0x9000, 0x4401, 
+0x0142, 0x0500, 0x7241, 0x6169, 0xff6c, 0x0300, 0xe352, 0x910b, 0xce8f, 
+0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 0x0000, 0x9000, 0xdc01, 0x017c, 
+0x0500, 0x7241, 0x6169, 0x006c, 0x5203, 0x0be3, 0x8f91, 0x11ce, 0xe39d, 
+0xaa00, 0x4b00, 0x51b8, 0x0001, 0x0000, 0x0190, 0x4244, 0x0001, 0x4105, 
+0x6972, 0x6c61, 0x0400, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 
+0xb84b, 0x6c51, 0x0074, 0x0000, 0x0000, 0x0000, 0x5204, 0x0be3, 0x8f91, 
+0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 0x746c, 0x0000, 0x0000, 0x0000, 
+
+    0
+END
+
+IDD_DLG_CDMANAGER DLGINIT
+BEGIN
+    IDC_NTGRAPH_FSR1, 0x376, 304, 0
+0x0000, 0x0000, 0x0000, 0x0001, 0x2922, 0x0000, 0x2074, 0x0000, 0x00c2, 
+0x0000, 0x4604, 0x5253, 0x0131, 0x0000, 0x0000, 0x0001, 0x0000, 0x0200, 
+0xc000, 0xc0c0, 0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 0x8000, 
+0x8080, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 0x0200, 0x6725, 0x2502, 0x0067, 
+0x0000, 0x0000, 0x0100, 0x0001, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0900, 0x6c45, 0x6d65, 0x6e65, 0x2d74, 
+0x0030, 0x0000, 0x0000, 0xffff, 0x00ff, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0101, 0x0300, 0xe352, 0x910b, 0xce8f, 
+0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 0x0000, 0x9000, 0x4401, 0x0142, 
+0x0500, 0x7241, 0x6169, 0xff6c, 0x0300, 0xe352, 0x910b, 0xce8f, 0x9d11, 
+0x00e3, 0x00aa, 0xb84b, 0x0151, 0x0000, 0x9000, 0xdc01, 0x017c, 0x0500, 
+0x7241, 0x6169, 0x006c, 0x5203, 0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 
+0x4b00, 0x51b8, 0x0001, 0x0000, 0x0190, 0x4244, 0x0001, 0x4105, 0x6972, 
+0x6c61, 0x0400, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 
+0x6c51, 0x0074, 0x0000, 0x0000, 0x0000, 0x5204, 0x0be3, 0x8f91, 0x11ce, 
+0xe39d, 0xaa00, 0x4b00, 0x51b8, 0x746c, 0x0000, 0x0000, 0x0000, 
+    IDC_NTGRAPH_FSR2, 0x376, 295, 0
+0x0000, 0x0000, 0x0000, 0x0001, 0x2c3c, 0x0000, 0x2074, 0x0000, 0x00c2, 
+0x0000, 0x4604, 0x5253, 0x0132, 0x0000, 0x0000, 0x0001, 0x0000, 0x0200, 
+0xc000, 0xc0c0, 0xff00, 0xffff, 0x0000, 0x0000, 0x0000, 0x0000, 0x8000, 
+0x8080, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 0x0200, 0x6725, 0x2502, 0x0067, 
+0x0000, 0x0000, 0x0100, 0xff01, 0xffff, 0xff00, 0xffff, 0x0000, 0x0000, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0xff00, 0xffff, 
+0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0000, 0x0100, 
+0x0001, 0x5203, 0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 
+0x0001, 0x0000, 0x0190, 0x4244, 0x0001, 0x4105, 0x6972, 0x6c61, 0x00ff, 
+0x5203, 0x0be3, 0x8f91, 0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 0x0001, 
+0x0000, 0x0190, 0x7cdc, 0x0001, 0x4105, 0x6972, 0x6c61, 0x0300, 0xe352, 
+0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x0151, 0x0000, 0x9000, 
+0x4401, 0x0142, 0x0500, 0x7241, 0x6169, 0x006c, 0x5204, 0x0be3, 0x8f91, 
+0x11ce, 0xe39d, 0xaa00, 0x4b00, 0x51b8, 0x746c, 0x0000, 0x0000, 0x0000, 
+0x0400, 0xe352, 0x910b, 0xce8f, 0x9d11, 0x00e3, 0x00aa, 0xb84b, 0x6c51, 
+0x0074, 0x0000, 0x0000, "\000" 
+    IDC_COMBO1, 0x403, 5, 0
+0x5655, 0xb0c7, "\000" 
+    IDC_COMBO1, 0x403, 5, 0
+0x5655, 0xf3ba, "\000" 
+    IDC_COMBO1, 0x403, 11, 0
+0xa1c8, 0xc2cf, 0xfab2, 0xb7c6, 0xf3ba, "\000" 
+    IDC_COMBO1, 0x403, 5, 0
+0xd5bf, 0xa8c9, "\000" 
+    0
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Toolbar
+//
+
+IDR_MAINFRAME TOOLBAR DISCARDABLE  16, 15
+BEGIN
+    BUTTON      IDC_STATIC_PN
+    BUTTON      IDC_COMBOX_PN
+    BUTTON      IDC_STATIC_SN
+    BUTTON      IDC_EDIT_SN
+    BUTTON      IDC_LOAD_SN
+END
+
+IDR_TOOLBAR TOOLBAR DISCARDABLE  16, 15
+BEGIN
+    BUTTON      IDC_LOAD_INFO
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDC_LOAD_INFO           "加载信息"
+    ID_START_TESTING        "开始测试"
+    ID_STOP_TESTING         "停止测试"
+    ID_SKIP_TESTING         "跳过测试"
+    ID_SHOW_TABLE           "显示图表"
+    ID_SHOW_LOG             "显示日志"
+    ID_ABOUT                "WSS测试系统相关信息"
+END
+
+#endif    // Chinese (P.R.C.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDR_MAINFRAME           ICON    DISCARDABLE     "res\\WSSAutoTestSystem.ico"
+IDR_WSSAUTTYPE          ICON    DISCARDABLE     "res\\WSSAutoTestSystemDoc.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_MAINFRAME ACCELERATORS PRELOAD MOVEABLE PURE 
+BEGIN
+    "N",            ID_FILE_NEW,            VIRTKEY, CONTROL
+    "O",            ID_FILE_OPEN,           VIRTKEY, CONTROL
+    "S",            ID_FILE_SAVE,           VIRTKEY, CONTROL
+    "Z",            ID_EDIT_UNDO,           VIRTKEY, CONTROL
+    "X",            ID_EDIT_CUT,            VIRTKEY, CONTROL
+    "C",            ID_EDIT_COPY,           VIRTKEY, CONTROL
+    "V",            ID_EDIT_PASTE,          VIRTKEY, CONTROL
+    VK_BACK,        ID_EDIT_UNDO,           VIRTKEY, ALT
+    VK_DELETE,      ID_EDIT_CUT,            VIRTKEY, SHIFT
+    VK_INSERT,      ID_EDIT_COPY,           VIRTKEY, CONTROL
+    VK_INSERT,      ID_EDIT_PASTE,          VIRTKEY, SHIFT
+    VK_F6,          ID_NEXT_PANE,           VIRTKEY 
+    VK_F6,          ID_PREV_PANE,           VIRTKEY, SHIFT
+END
+
+
+#ifndef _MAC
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 1,0,0,1
+ PRODUCTVERSION 1,0,0,1
+ FILEFLAGSMASK 0x3fL
+#ifdef _DEBUG
+ FILEFLAGS 0x1L
+#else
+ FILEFLAGS 0x0L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x1L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "CompanyName", "\0"
+            VALUE "FileDescription", "WSSAutoTestSystem MFC Application\0"
+            VALUE "FileVersion", "1, 0, 0, 1\0"
+            VALUE "InternalName", "WSSAutoTestSystem\0"
+            VALUE "LegalCopyright", "Copyright (C) 2013\0"
+            VALUE "LegalTrademarks", "\0"
+            VALUE "OriginalFilename", "WSSAutoTestSystem.EXE\0"
+            VALUE "ProductName", "WSSAutoTestSystem Application\0"
+            VALUE "ProductVersion", "1, 0, 0, 1\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END
+
+#endif    // !_MAC
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    IDR_MAINFRAME           "WSSAutoTestSystem\n\nWSSAut\n\n\nWSSAutoTestSystem.Document\nWSSAut Document"
+END
+
+STRINGTABLE PRELOAD DISCARDABLE 
+BEGIN
+    AFX_IDS_APP_TITLE       "WSSAutoTestSystem"
+    AFX_IDS_IDLEMESSAGE     "Ready"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_INDICATOR_EXT        "EXT"
+    ID_INDICATOR_CAPS       "CAP"
+    ID_INDICATOR_NUM        "NUM"
+    ID_INDICATOR_SCRL       "SCRL"
+    ID_INDICATOR_OVR        "OVR"
+    ID_INDICATOR_REC        "REC"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_FILE_NEW             "Create a new document\nNew"
+    ID_FILE_OPEN            "Open an existing document\nOpen"
+    ID_FILE_CLOSE           "Close the active document\nClose"
+    ID_FILE_SAVE            "Save the active document\nSave"
+    ID_FILE_SAVE_AS         "Save the active document with a new name\nSave As"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_APP_ABOUT            "Display program information, version number and copyright\nAbout"
+    ID_APP_EXIT             "Quit the application; prompts to save documents\nExit"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_FILE_MRU_FILE1       "Open this document"
+    ID_FILE_MRU_FILE2       "Open this document"
+    ID_FILE_MRU_FILE3       "Open this document"
+    ID_FILE_MRU_FILE4       "Open this document"
+    ID_FILE_MRU_FILE5       "Open this document"
+    ID_FILE_MRU_FILE6       "Open this document"
+    ID_FILE_MRU_FILE7       "Open this document"
+    ID_FILE_MRU_FILE8       "Open this document"
+    ID_FILE_MRU_FILE9       "Open this document"
+    ID_FILE_MRU_FILE10      "Open this document"
+    ID_FILE_MRU_FILE11      "Open this document"
+    ID_FILE_MRU_FILE12      "Open this document"
+    ID_FILE_MRU_FILE13      "Open this document"
+    ID_FILE_MRU_FILE14      "Open this document"
+    ID_FILE_MRU_FILE15      "Open this document"
+    ID_FILE_MRU_FILE16      "Open this document"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_NEXT_PANE            "Switch to the next window pane\nNext Pane"
+    ID_PREV_PANE            "Switch back to the previous window pane\nPrevious Pane"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_WINDOW_SPLIT         "Split the active window into panes\nSplit"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_EDIT_CLEAR           "Erase the selection\nErase"
+    ID_EDIT_CLEAR_ALL       "Erase everything\nErase All"
+    ID_EDIT_COPY            "Copy the selection and put it on the Clipboard\nCopy"
+    ID_EDIT_CUT             "Cut the selection and put it on the Clipboard\nCut"
+    ID_EDIT_FIND            "Find the specified text\nFind"
+    ID_EDIT_PASTE           "Insert Clipboard contents\nPaste"
+    ID_EDIT_REPEAT          "Repeat the last action\nRepeat"
+    ID_EDIT_REPLACE         "Replace specific text with different text\nReplace"
+    ID_EDIT_SELECT_ALL      "Select the entire document\nSelect All"
+    ID_EDIT_UNDO            "Undo the last action\nUndo"
+    ID_EDIT_REDO            "Redo the previously undone action\nRedo"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    ID_VIEW_TOOLBAR         "Show or hide the toolbar\nToggle ToolBar"
+    ID_VIEW_STATUS_BAR      "Show or hide the status bar\nToggle StatusBar"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_SCSIZE          "Change the window size"
+    AFX_IDS_SCMOVE          "Change the window position"
+    AFX_IDS_SCMINIMIZE      "Reduce the window to an icon"
+    AFX_IDS_SCMAXIMIZE      "Enlarge the window to full size"
+    AFX_IDS_SCNEXTWINDOW    "Switch to the next document window"
+    AFX_IDS_SCPREVWINDOW    "Switch to the previous document window"
+    AFX_IDS_SCCLOSE         "Close the active window and prompts to save the documents"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    AFX_IDS_SCRESTORE       "Restore the window to normal size"
+    AFX_IDS_SCTASKLIST      "Activate Task List"
+END
+
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+#define _AFX_NO_SPLITTER_RESOURCES
+#define _AFX_NO_OLE_RESOURCES
+#define _AFX_NO_TRACKER_RESOURCES
+#define _AFX_NO_PROPERTY_RESOURCES
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE 9, 1
+#pragma code_page(1252)
+#endif //_WIN32
+#include "res\WSSAutoTestSystem.rc2"  // non-Microsoft Visual C++ edited resources
+#include "afxres.rc"         // Standard components
+#endif
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

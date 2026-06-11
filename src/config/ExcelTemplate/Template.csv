@@ -1,0 +1,54 @@
+Port,IL/dB,,Uniforminty /dB,PDL/dB,Ripple/dB,Shift_max,Shift_min,Shift/GHz,Adjecent channel isolation@GHz,,,,,,Cross Talk Min @ GHz ,,,,,,Half Clean Pass Bandwidth (GHz) @ dB,,,,,,,Pass BW Min (GHz) @ dB,,,,,,,Isolation,,stopBand,WDL,,,
+CCF,ITU Shift,Max.IL,Min.IL,Ripple,PDL@clearband,Cross Talk (dB) @ GHz,,,,,,Adjecent channel isolation@GHz,,,,,,Half Clean Pass Bandwidth (GHz) @ dB,,,,,,,,,,,,,,Pass Bandwidth (GHz) @ dB,,,,,,,StopBand,Isolation,
+Port,CCF,ITU Shift,Max.IL,Min.IL,Ripple,PDL@clearband,Cross Talk (dB) @ GHz,,,,,,Adjecent channel isolation@GHz,,,,,,Half Clean Pass Bandwidth (GHz) @ dB,,,,,,,,,,,,,,Pass Bandwidth (GHz) @ dB,,,,,,,StopBand,Isolation
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+,,,,,,,,,,,Inspector: ,,,Checked By:,,Date:    
+,,,,,,,,,,,,,,,,            Form #889 CFOI Rev:01
+"Oplink Communications,Inc.",,,,,,,,,,,,,,,,

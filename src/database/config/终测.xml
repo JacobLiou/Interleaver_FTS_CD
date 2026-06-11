@@ -1,0 +1,259 @@
+<AMTS>
+	<SN DESCRIPTION="Serial Number">CFOI00027134</SN>
+	<PN DESCRIPTION="PN">CFOI050100OPL03</PN>
+	<SPEC DESCRIPTION="SPEC">9517</SPEC>
+	<SPECNO DESCRIPTION="SPECNO">9517-06</SPECNO>
+	<SO DESCRIPTION="SO">342466-3.1^C</SO>
+	<PD_PIN_COUNT DESCRIPTION="PD_PIN_COUNT"/>
+	<PROCESS_TYPE DESCRIPTION="Process Type">CFOI_ZCCD</PROCESS_TYPE>
+	<PROCESS_TYPE_UP DESCRIPTION="Process Type Up">CFOI_ZC</PROCESS_TYPE_UP>
+	<TT DESCRIPTION="Test Type 1.Normal 2.Retest 3.Final">1</TT>
+	<SOFTWARE DESCRIPTION="Software GFQC 1830 OSA EVOA DC EXFO DEVICE">1830</SOFTWARE>
+	<USER DESCRIPTION="Operator"/>
+	<START DESCRIPTION="Start Time"/>
+	<DATE DESCRIPTION="Finish Time"/>
+	<COMPUTER DESCRIPTION="Computer Name"/>
+	<FreeCheckType DESCRIPTION="Reduce Testing Module">0</FreeCheckType>
+	<TEMP VALUE="0" CAPTION="23">
+		<PORT VALUE="Com-To-Odd-ITU">
+			<EX>
+				<KEY NAME="MinIL(7952a7a8)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="MaxIL(d534286d)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Ripple(aa74cbb3)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CrossTalk(84dc49c7)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="Isolation(f101c069)" MAX="75.0000" MIN="19.0000" FREE_MAX="75.0000" FREE_MIN="19.0000" RESULT=""/>
+				<KEY NAME="Adj_Iso(d40ab0dd)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PDL(cc4e7160)" MAX="0.2000" MIN="0.0000" FREE_MAX="0.2000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="StopBand(f0ab1ec0)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Uniformity(14ba9166)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PMD(20cfb63f)" MAX="0.3000" MIN="0.0000" FREE_MAX="0.3000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="GDR(8c955307)" MAX="3.0000" MIN="0.0000" FREE_MAX="3.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CD(91395fd4)" MAX="50.0000" MIN="-50.0000" FREE_MAX="50.0000" FREE_MIN="-50.0000" RESULT=""/>
+				<KEY NAME="DIR(16a48360)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="RL(afb49b5f)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="RL(54a659a0)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="MaxIL(8415d941)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+			</EX>
+		</PORT>
+		<PORT VALUE="Com-To-Even-ITU">
+			<EX>
+				<KEY NAME="MinIL(e4bc75b7)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="MaxIL(842b1524)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Ripple(89d45458)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CrossTalk(f65daaaf)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="Isolation(d84695f2)" MAX="75.0000" MIN="19.0000" FREE_MAX="75.0000" FREE_MIN="19.0000" RESULT=""/>
+				<KEY NAME="Adj_Iso(3f29af9f)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PDL(33b5977d)" MAX="0.2000" MIN="0.0000" FREE_MAX="0.2000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="StopBand(3e2f1d3b)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Uniformity(c7e4a594)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PMD(7ac45f02)" MAX="0.3000" MIN="0.0000" FREE_MAX="0.3000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="GDR(9131d929)" MAX="3.0000" MIN="0.0000" FREE_MAX="3.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CD(3817ed56)" MAX="50.0000" MIN="-50.0000" FREE_MAX="50.0000" FREE_MIN="-50.0000" RESULT=""/>
+				<KEY NAME="DIR(5d752521)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="RL(5b0f0ed8)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="RL(b17fe9a8)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="MaxIL(eda15645)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+			</EX>
+		</PORT>
+	</TEMP>
+	<TEMP VALUE="1" CAPTION="0">
+		<PORT VALUE="Com-To-Odd-ITU">
+			<EX>
+				<KEY NAME="MinIL(7952a7a8)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="MaxIL(d534286d)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Ripple(aa74cbb3)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CrossTalk(84dc49c7)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="Isolation(f101c069)" MAX="75.0000" MIN="19.0000" FREE_MAX="75.0000" FREE_MIN="19.0000" RESULT=""/>
+				<KEY NAME="Adj_Iso(d40ab0dd)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PDL(cc4e7160)" MAX="0.2000" MIN="0.0000" FREE_MAX="0.2000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="StopBand(f0ab1ec0)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Uniformity(14ba9166)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PMD(20cfb63f)" MAX="0.3000" MIN="0.0000" FREE_MAX="0.3000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="GDR(8c955307)" MAX="3.0000" MIN="0.0000" FREE_MAX="3.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CD(91395fd4)" MAX="50.0000" MIN="-50.0000" FREE_MAX="50.0000" FREE_MIN="-50.0000" RESULT=""/>
+				<KEY NAME="DIR(16a48360)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="RL(afb49b5f)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="RL(54a659a0)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="MaxIL(8415d941)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+			</EX>
+		</PORT>
+		<PORT VALUE="Com-To-Even-ITU">
+			<EX>
+				<KEY NAME="MinIL(e4bc75b7)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="MaxIL(842b1524)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Ripple(89d45458)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CrossTalk(f65daaaf)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="Isolation(d84695f2)" MAX="75.0000" MIN="19.0000" FREE_MAX="75.0000" FREE_MIN="19.0000" RESULT=""/>
+				<KEY NAME="Adj_Iso(3f29af9f)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PDL(33b5977d)" MAX="0.2000" MIN="0.0000" FREE_MAX="0.2000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="StopBand(3e2f1d3b)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Uniformity(c7e4a594)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PMD(7ac45f02)" MAX="0.3000" MIN="0.0000" FREE_MAX="0.3000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="GDR(9131d929)" MAX="3.0000" MIN="0.0000" FREE_MAX="3.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CD(3817ed56)" MAX="50.0000" MIN="-50.0000" FREE_MAX="50.0000" FREE_MIN="-50.0000" RESULT=""/>
+				<KEY NAME="DIR(5d752521)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="RL(5b0f0ed8)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="RL(b17fe9a8)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="MaxIL(eda15645)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+			</EX>
+		</PORT>
+	</TEMP>
+	<TEMP VALUE="2" CAPTION="65">
+		<PORT VALUE="Com-To-Odd-ITU">
+			<EX>
+				<KEY NAME="MinIL(7952a7a8)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="MaxIL(d534286d)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Ripple(aa74cbb3)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CrossTalk(84dc49c7)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="Isolation(f101c069)" MAX="75.0000" MIN="19.0000" FREE_MAX="75.0000" FREE_MIN="19.0000" RESULT=""/>
+				<KEY NAME="Adj_Iso(d40ab0dd)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PDL(cc4e7160)" MAX="0.2000" MIN="0.0000" FREE_MAX="0.2000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="StopBand(f0ab1ec0)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Uniformity(14ba9166)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PMD(20cfb63f)" MAX="0.3000" MIN="0.0000" FREE_MAX="0.3000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="GDR(8c955307)" MAX="3.0000" MIN="0.0000" FREE_MAX="3.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CD(91395fd4)" MAX="50.0000" MIN="-50.0000" FREE_MAX="50.0000" FREE_MIN="-50.0000" RESULT=""/>
+				<KEY NAME="DIR(16a48360)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="RL(afb49b5f)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="RL(54a659a0)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="MaxIL(8415d941)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+			</EX>
+		</PORT>
+		<PORT VALUE="Com-To-Even-ITU">
+			<EX>
+				<KEY NAME="MinIL(e4bc75b7)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="MaxIL(842b1524)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Ripple(89d45458)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CrossTalk(f65daaaf)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="Isolation(d84695f2)" MAX="75.0000" MIN="19.0000" FREE_MAX="75.0000" FREE_MIN="19.0000" RESULT=""/>
+				<KEY NAME="Adj_Iso(3f29af9f)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PDL(33b5977d)" MAX="0.2000" MIN="0.0000" FREE_MAX="0.2000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="StopBand(3e2f1d3b)" MAX="75.0000" MIN="0.0000" FREE_MAX="75.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="Uniformity(c7e4a594)" MAX="0.4000" MIN="0.0000" FREE_MAX="0.4000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="PMD(7ac45f02)" MAX="0.3000" MIN="0.0000" FREE_MAX="0.3000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="GDR(9131d929)" MAX="3.0000" MIN="0.0000" FREE_MAX="3.0000" FREE_MIN="0.0000" RESULT=""/>
+				<KEY NAME="CD(3817ed56)" MAX="50.0000" MIN="-50.0000" FREE_MAX="50.0000" FREE_MIN="-50.0000" RESULT=""/>
+				<KEY NAME="DIR(5d752521)" MAX="75.0000" MIN="50.0000" FREE_MAX="75.0000" FREE_MIN="50.0000" RESULT=""/>
+				<KEY NAME="RL(5b0f0ed8)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="RL(b17fe9a8)" MAX="75.0000" MIN="42.0000" FREE_MAX="75.0000" FREE_MIN="42.0000" RESULT=""/>
+				<KEY NAME="MaxIL(eda15645)" MAX="1.8000" MIN="0.0000" FREE_MAX="1.8000" FREE_MIN="0.0000" RESULT=""/>
+			</EX>
+		</PORT>
+	</TEMP>
+	<WDM>
+		<Temperature value="room">
+			<Com-To-Odd value="ITU" DataSrc="Com-To-Odd" RowIndex="1" ChannelType="100G">
+				<MinIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="1" desc="MinIL(7952a7a8)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="2" desc="MaxIL(d534286d)" RESULT=""/>
+				<Ripple basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="3" desc="Ripple(aa74cbb3)" RESULT=""/>
+				<CrossTalk basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="4" desc="CrossTalk(84dc49c7)" RESULT=""/>
+				<Isolation basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="19" MAX="75" FREEMIN="19" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="5" desc="Isolation(f101c069)" RESULT=""/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="6" desc="Adj_Iso(d40ab0dd)" RESULT=""/>
+				<PDL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.2" FREEMIN="0" FREEMAX="0.2" ItemType="SWSScan" ChannelItemsIndex="7" desc="PDL(cc4e7160)" RESULT=""/>
+				<StopBand basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="8" desc="StopBand(f0ab1ec0)" RESULT=""/>
+				<Uniformity basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="9" desc="Uniformity(14ba9166)" RESULT=""/>
+				<PMD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="0.3" FREEMIN="0" FREEMAX="0.3" ItemType="8164Scan" ChannelItemsIndex="10" desc="PMD(20cfb63f)" RESULT=""/>
+				<GDR basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="3.0" FREEMIN="0" FREEMAX="3.0" ItemType="8164Scan" ChannelItemsIndex="11" desc="GDR(8c955307)" RESULT=""/>
+				<CD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="-50" MAX="50" FREEMIN="-50" FREEMAX="50" ItemType="8164Scan" ChannelItemsIndex="12" desc="CD(91395fd4)" RESULT=""/>
+				<DIR basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="1" desc="DIR(16a48360)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="2" desc="RL(afb49b5f)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="3" desc="RL(54a659a0)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="PointTest" ChannelItemsIndex="1" desc="MaxIL(8415d941)" RESULT=""/>
+			</Com-To-Odd>
+			<Com-To-Even value="ITU" DataSrc="Com-To-Even" RowIndex="1" ChannelType="100G">
+				<MinIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="1" desc="MinIL(e4bc75b7)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="2" desc="MaxIL(842b1524)" RESULT=""/>
+				<Ripple basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="3" desc="Ripple(89d45458)" RESULT=""/>
+				<CrossTalk basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="4" desc="CrossTalk(f65daaaf)" RESULT=""/>
+				<Isolation basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="19" MAX="75" FREEMIN="19" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="5" desc="Isolation(d84695f2)" RESULT=""/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="6" desc="Adj_Iso(3f29af9f)" RESULT=""/>
+				<PDL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.2" FREEMIN="0" FREEMAX="0.2" ItemType="SWSScan" ChannelItemsIndex="7" desc="PDL(33b5977d)" RESULT=""/>
+				<StopBand basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="8" desc="StopBand(3e2f1d3b)" RESULT=""/>
+				<Uniformity basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="9" desc="Uniformity(c7e4a594)" RESULT=""/>
+				<PMD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="0.3" FREEMIN="0" FREEMAX="0.3" ItemType="8164Scan" ChannelItemsIndex="10" desc="PMD(7ac45f02)" RESULT=""/>
+				<GDR basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="3.0" FREEMIN="0" FREEMAX="3.0" ItemType="8164Scan" ChannelItemsIndex="11" desc="GDR(9131d929)" RESULT=""/>
+				<CD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="-50" MAX="50" FREEMIN="-50" FREEMAX="50" ItemType="8164Scan" ChannelItemsIndex="12" desc="CD(3817ed56)" RESULT=""/>
+				<DIR basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="1" desc="DIR(5d752521)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="2" desc="RL(5b0f0ed8)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="3" desc="RL(b17fe9a8)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="PointTest" ChannelItemsIndex="1" desc="MaxIL(eda15645)" RESULT=""/>
+			</Com-To-Even>
+		</Temperature>
+		<Temperature value="low">
+			<Com-To-Odd value="ITU" DataSrc="Com-To-Odd" RowIndex="1" ChannelType="100G">
+				<MinIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="1" desc="MinIL(7952a7a8)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="2" desc="MaxIL(d534286d)" RESULT=""/>
+				<Ripple basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="3" desc="Ripple(aa74cbb3)" RESULT=""/>
+				<CrossTalk basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="4" desc="CrossTalk(84dc49c7)" RESULT=""/>
+				<Isolation basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="19" MAX="75" FREEMIN="19" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="5" desc="Isolation(f101c069)" RESULT=""/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="6" desc="Adj_Iso(d40ab0dd)" RESULT=""/>
+				<PDL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.2" FREEMIN="0" FREEMAX="0.2" ItemType="SWSScan" ChannelItemsIndex="7" desc="PDL(cc4e7160)" RESULT=""/>
+				<StopBand basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="8" desc="StopBand(f0ab1ec0)" RESULT=""/>
+				<Uniformity basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="9" desc="Uniformity(14ba9166)" RESULT=""/>
+				<PMD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="0.3" FREEMIN="0" FREEMAX="0.3" ItemType="8164Scan" ChannelItemsIndex="10" desc="PMD(20cfb63f)" RESULT=""/>
+				<GDR basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="3.0" FREEMIN="0" FREEMAX="3.0" ItemType="8164Scan" ChannelItemsIndex="11" desc="GDR(8c955307)" RESULT=""/>
+				<CD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="-50" MAX="50" FREEMIN="-50" FREEMAX="50" ItemType="8164Scan" ChannelItemsIndex="12" desc="CD(91395fd4)" RESULT=""/>
+				<DIR basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="1" desc="DIR(16a48360)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="2" desc="RL(afb49b5f)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="3" desc="RL(54a659a0)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="PointTest" ChannelItemsIndex="1" desc="MaxIL(8415d941)" RESULT=""/>
+			</Com-To-Odd>
+			<Com-To-Even value="ITU" DataSrc="Com-To-Even" RowIndex="1" ChannelType="100G">
+				<MinIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="1" desc="MinIL(e4bc75b7)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="2" desc="MaxIL(842b1524)" RESULT=""/>
+				<Ripple basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="3" desc="Ripple(89d45458)" RESULT=""/>
+				<CrossTalk basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="4" desc="CrossTalk(f65daaaf)" RESULT=""/>
+				<Isolation basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="19" MAX="75" FREEMIN="19" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="5" desc="Isolation(d84695f2)" RESULT=""/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="6" desc="Adj_Iso(3f29af9f)" RESULT=""/>
+				<PDL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.2" FREEMIN="0" FREEMAX="0.2" ItemType="SWSScan" ChannelItemsIndex="7" desc="PDL(33b5977d)" RESULT=""/>
+				<StopBand basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="8" desc="StopBand(3e2f1d3b)" RESULT=""/>
+				<Uniformity basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="9" desc="Uniformity(c7e4a594)" RESULT=""/>
+				<PMD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="0.3" FREEMIN="0" FREEMAX="0.3" ItemType="8164Scan" ChannelItemsIndex="10" desc="PMD(7ac45f02)" RESULT=""/>
+				<GDR basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="3.0" FREEMIN="0" FREEMAX="3.0" ItemType="8164Scan" ChannelItemsIndex="11" desc="GDR(9131d929)" RESULT=""/>
+				<CD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="-50" MAX="50" FREEMIN="-50" FREEMAX="50" ItemType="8164Scan" ChannelItemsIndex="12" desc="CD(3817ed56)" RESULT=""/>
+				<DIR basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="1" desc="DIR(5d752521)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="2" desc="RL(5b0f0ed8)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="3" desc="RL(b17fe9a8)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="PointTest" ChannelItemsIndex="1" desc="MaxIL(eda15645)" RESULT=""/>
+			</Com-To-Even>
+		</Temperature>
+		<Temperature value="high">
+			<Com-To-Odd value="ITU" DataSrc="Com-To-Odd" RowIndex="1" ChannelType="100G">
+				<MinIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="1" desc="MinIL(7952a7a8)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="2" desc="MaxIL(d534286d)" RESULT=""/>
+				<Ripple basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="3" desc="Ripple(aa74cbb3)" RESULT=""/>
+				<CrossTalk basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="4" desc="CrossTalk(84dc49c7)" RESULT=""/>
+				<Isolation basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="19" MAX="75" FREEMIN="19" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="5" desc="Isolation(f101c069)" RESULT=""/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="6" desc="Adj_Iso(d40ab0dd)" RESULT=""/>
+				<PDL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.2" FREEMIN="0" FREEMAX="0.2" ItemType="SWSScan" ChannelItemsIndex="7" desc="PDL(cc4e7160)" RESULT=""/>
+				<StopBand basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="8" desc="StopBand(f0ab1ec0)" RESULT=""/>
+				<Uniformity basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="9" desc="Uniformity(14ba9166)" RESULT=""/>
+				<PMD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="0.3" FREEMIN="0" FREEMAX="0.3" ItemType="8164Scan" ChannelItemsIndex="10" desc="PMD(20cfb63f)" RESULT=""/>
+				<GDR basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="3.0" FREEMIN="0" FREEMAX="3.0" ItemType="8164Scan" ChannelItemsIndex="11" desc="GDR(8c955307)" RESULT=""/>
+				<CD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="-50" MAX="50" FREEMIN="-50" FREEMAX="50" ItemType="8164Scan" ChannelItemsIndex="12" desc="CD(91395fd4)" RESULT=""/>
+				<DIR basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="1" desc="DIR(16a48360)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="2" desc="RL(afb49b5f)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="3" desc="RL(54a659a0)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="PointTest" ChannelItemsIndex="1" desc="MaxIL(8415d941)" RESULT=""/>
+			</Com-To-Odd>
+			<Com-To-Even value="ITU" DataSrc="Com-To-Even" RowIndex="1" ChannelType="100G">
+				<MinIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="1" desc="MinIL(e4bc75b7)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="SWSScan" ChannelItemsIndex="2" desc="MaxIL(842b1524)" RESULT=""/>
+				<Ripple basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="3" desc="Ripple(89d45458)" RESULT=""/>
+				<CrossTalk basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="4" desc="CrossTalk(f65daaaf)" RESULT=""/>
+				<Isolation basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="19" MAX="75" FREEMIN="19" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="5" desc="Isolation(d84695f2)" RESULT=""/>
+				<Adj_Iso basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="6" desc="Adj_Iso(3f29af9f)" RESULT=""/>
+				<PDL basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.2" FREEMIN="0" FREEMAX="0.2" ItemType="SWSScan" ChannelItemsIndex="7" desc="PDL(33b5977d)" RESULT=""/>
+				<StopBand basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="75" FREEMIN="0" FREEMAX="75" ItemType="SWSScan" ChannelItemsIndex="8" desc="StopBand(3e2f1d3b)" RESULT=""/>
+				<Uniformity basedcenter="ITU" Caption="FinalScan" passband="12.5" MIN="0" MAX="0.4" FREEMIN="0" FREEMAX="0.4" ItemType="SWSScan" ChannelItemsIndex="9" desc="Uniformity(c7e4a594)" RESULT=""/>
+				<PMD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="0.3" FREEMIN="0" FREEMAX="0.3" ItemType="8164Scan" ChannelItemsIndex="10" desc="PMD(7ac45f02)" RESULT=""/>
+				<GDR basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="0" MAX="3.0" FREEMIN="0" FREEMAX="3.0" ItemType="8164Scan" ChannelItemsIndex="11" desc="GDR(9131d929)" RESULT=""/>
+				<CD basedcenter="ITU" Caption="FinalScanCD" passband="12.5" MIN="-50" MAX="50" FREEMIN="-50" FREEMAX="50" ItemType="8164Scan" ChannelItemsIndex="12" desc="CD(3817ed56)" RESULT=""/>
+				<DIR basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="50" MAX="75" FREEMIN="50" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="1" desc="DIR(5d752521)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="2" desc="RL(5b0f0ed8)" RESULT=""/>
+				<RL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" depth="0.5" linefittype="polymal" order="-1" unit="GHz" MIN="42" MAX="75" FREEMIN="42" FREEMAX="75" ItemType="PointTest" ChannelItemsIndex="3" desc="RL(b17fe9a8)" RESULT=""/>
+				<MaxIL basedcenter="ITU" Caption="FinalScanPointTest" passband="12.5" MIN="0" MAX="1.8" FREEMIN="0" FREEMAX="1.8" ItemType="PointTest" ChannelItemsIndex="1" desc="MaxIL(eda15645)" RESULT=""/>
+			</Com-To-Even>
+		</Temperature>
+	</WDM>
+</AMTS>
